@@ -49,10 +49,9 @@ const getsteps = () => {
     }
 
   })
-
 }
 
-getsteps()
+// getsteps()
 
 nexButton.forEach(btn => {
 
@@ -89,9 +88,7 @@ Form.addEventListener('submit', (e) => {
   if (currentStep === steps.length - 1) {
     playlastOne()
   }
-
   // console.log(currentStep, steps.length - 1);
-
   getdata()
   getsteps()
 
