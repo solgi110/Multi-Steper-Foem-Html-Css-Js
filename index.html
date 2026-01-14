@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multi steper Form</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/2cca22deab.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+  <form class="form">
+
+    <h1>Login and Register</h1>
+
+    <div class="step-down">
+
+      <div class="step">
+        <p> Name</p>
+        <div class="steper  ">
+          <span class="num  ">1</span>
+          <span class="checking  fa fa-check  "> </span>
+        </div>
+
+      </div>
+
+      <div class="step">
+        <p> Addre</p>
+        <div class="steper ">
+          <span class="num ">2</span>
+          <span class="checking  fa fa-check "> </span>
+
+        </div>
+
+      </div>
+
+      <div class="step">
+        <p> Messa</p>
+        <div class="steper">
+          <span class="num">3</span>
+          <span class=" checking  fa fa-check"> </span>
+        </div>
+
+      </div>
+      <div class="step">
+
+        <p> finish</p>
+        <div class="steper lastelement lastStep">
+          <span class="num  gofl">🔒</span>
+          <span class="checking  fa fa-check"> </span>
+        </div>
+
+      </div>
+     
+    </div>
+
+    <div class="container">
+
+
+      <div class="card  act">
+        <h2> step 1</h2>
+
+        <div class="card-group">
+          <label for="name">Name :</label>
+          <input type="text" class="inp">
+        </div>
+
+        <div class="card-group">
+          <label for="email">Email :</label>
+          <input type="text" class="inp">
+        </div>
+
+        <div class="card-group">
+          <label for="password">password :</label>
+          <input type="password" class="inp">
+        </div>
+
+        <div class="button-group">
+          <button class="next-button"> next</button>
+        </div>
+
+      </div>
+
+      <div class="card ">
+
+        <h2> step 2</h2>
+
+        <div class="card-group">
+          <label for="adress">Addres :</label>
+          <input type="text" class="inp">
+        </div>
+
+        <div class="card-group">
+          <label for="post">Post Code :</label>
+          <input type="text" class="inp">
+        </div>
+
+        <div class="card-group">
+          <label for="teleefn">telefon :</label>
+          <input type="text" class="inp">
+        </div>
+
+        <div class="button-group">
+          <button class="pre-button"> previos</button>
+          <button class="next-button"> next </button>
+        </div>
+
+      </div>
+
+
+      <form class="submitForm"> </form>
+
+      <div class="card ">
+
+        <h2> step 3</h2>
+
+        <div class="card-group">
+          <label for="subject">Subject:</label>
+          <input type="text" class="inp">
+        </div>
+
+        <div class="card-group">
+          <label for="write">writing :</label>
+          <input type="text" class="inp">
+        </div>
+
+        <div class="card-group">
+          <label for="repeat">Repeat :</label>
+          <input type="text" class="inp">
+        </div>
+
+        <div class="button-group">
+          <button class="pre-button"> previos</button>
+          <button class="subButton" type="submit"> Submit </button>
+        </div>
+
+      </div>
+
+
+    </div>
+
+  </form>
+
+
+  <script src="main.js"></script>
+</body>
+
+</html>
